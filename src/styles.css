@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  /* APITable Daylight — crisp spreadsheet white/slate with iconic violet-indigo #7b67ee */
+  --api-bg: #f5f6fa;
+  --api-surface: #ffffff;
+  --api-surface-subtle: #f7f8fc;
+  --api-surface-hover: #eeeff7;
+  --api-header-bg: #fafbfe;
+  --api-border: #e4e7f0;
+  --api-border-strong: #cdd2e2;
+
+  --api-text: #1b1f2b;
+  --api-text-secondary: #4c5368;
+  --api-muted: #7b8399;
+
+  --api-accent: #7b67ee;
+  --api-accent-hover: #6752e4;
+  --api-accent-soft: rgba(123, 103, 238, 0.11);
+  --api-accent-ring: rgba(123, 103, 238, 0.28);
+
+  --api-emerald: #059669;
+  --api-emerald-soft: rgba(5, 150, 105, 0.12);
+  --api-amber: #d97706;
+  --api-amber-soft: rgba(217, 119, 6, 0.12);
+  --api-rose: #e11d48;
+  --api-rose-soft: rgba(225, 29, 72, 0.11);
+
+  --api-shadow-card: 0 4px 16px -4px rgba(27, 31, 43, 0.08), 0 1px 3px rgba(27, 31, 43, 0.05);
+  --api-shadow-popover: 0 14px 32px -8px rgba(27, 31, 43, 0.18), 0 2px 8px rgba(27, 31, 43, 0.08);
+}
+
+:root[data-theme='dark'] {
+  /* APITable Midnight — deep slate spreadsheet with luminous #8d7bf5 violet-indigo */
+  --api-bg: #12141c;
+  --api-surface: #191c26;
+  --api-surface-subtle: #202432;
+  --api-surface-hover: #282d3f;
+  --api-header-bg: #1c202c;
+  --api-border: #2a2f42;
+  --api-border-strong: #3c435c;
+
+  --api-text: #eef0f7;
+  --api-text-secondary: #c1c7da;
+  --api-muted: #848ca6;
+
+  --api-accent: #8d7bf5;
+  --api-accent-hover: #a090ff;
+  --api-accent-soft: rgba(141, 123, 245, 0.18);
+  --api-accent-ring: rgba(141, 123, 245, 0.36);
+
+  --api-emerald: #34d399;
+  --api-emerald-soft: rgba(52, 211, 153, 0.17);
+  --api-amber: #fbbf24;
+  --api-amber-soft: rgba(251, 191, 36, 0.17);
+  --api-rose: #fb7185;
+  --api-rose-soft: rgba(251, 113, 133, 0.18);
+
+  --api-shadow-card: 0 6px 20px -4px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.25);
+  --api-shadow-popover: 0 16px 36px -8px rgba(0, 0, 0, 0.6), 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--api-bg);
+  color: var(--api-text);
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    'Noto Sans SC',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+code,
+pre,
+.font-mono {
+  font-family:
+    'JetBrains Mono',
+    'Fira Code',
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+}
+
+/* Crisp spreadsheet grid borders */
+.api-grid-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.api-grid-cell {
+  border-right: 1px solid var(--api-border);
+  border-bottom: 1px solid var(--api-border);
+}
+
+.api-grid-row:hover td {
+  background-color: var(--api-surface-subtle);
+}
+
+/* Subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--api-border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--api-muted);
+}
