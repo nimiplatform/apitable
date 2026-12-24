@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [apitable/apitable](https://github.com/apitable/apitable)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # APITable (维格表) — Nimi Local-First Edition
 
 Local-first multidimensional relational datasheet workstation adapted from [APITable](https://github.com/apitable/apitable) for Nimi (`managed-web` + `web`, dev port `4500`).

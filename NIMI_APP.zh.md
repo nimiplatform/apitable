@@ -35,6 +35,6 @@
 
 ## 帮助与上游项目
 
-- 维格表 Nimi 适配与问题反馈：https://github.com/nimiplatform/apitable/issues
+- 维格表 Nimi 适配与问题反馈：[Nimi Issues](https://github.com/nimiplatform/nimi/issues)
 - 上游开源项目 APITable（AGPL-3.0 协议）：https://github.com/apitable/apitable
 - APITable 官网：https://apitable.com

@@ -36,6 +36,6 @@ When connected to Nimi Runtime, APITable passively provides the local integratio
 
 ## Help & Upstream Project
 
-- APITable Nimi adaptation & issue tracker: https://github.com/nimiplatform/apitable/issues
+- [Nimi fork](https://github.com/nimiplatform/apitable) · [Report an issue](https://github.com/nimiplatform/nimi/issues)
 - Upstream APITable project (AGPL-3.0 License): https://github.com/apitable/apitable
 - APITable documentation & community: https://apitable.com
